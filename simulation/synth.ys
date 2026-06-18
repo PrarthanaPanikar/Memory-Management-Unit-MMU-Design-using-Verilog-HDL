@@ -1,0 +1,11 @@
+read_verilog rtl/mmu.v
+
+hierarchy -top mmu
+
+proc
+opt
+
+memory
+opt
+
+stat

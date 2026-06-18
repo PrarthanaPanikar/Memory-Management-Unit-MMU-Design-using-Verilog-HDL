@@ -1,0 +1,79 @@
+$date
+	Thu Jun 18 10:44:36 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mmu_tb $end
+$var wire 1 ! translation_valid $end
+$var wire 1 " protection_fault $end
+$var wire 16 # physical_addr [15:0] $end
+$var wire 1 $ page_fault $end
+$var reg 1 % access_type $end
+$var reg 1 & enable $end
+$var reg 16 ' virtual_addr [15:0] $end
+$scope module DUT $end
+$var wire 1 % access_type $end
+$var wire 1 & enable $end
+$var wire 16 ( virtual_addr [15:0] $end
+$var wire 8 ) vpn [7:0] $end
+$var wire 8 * offset [7:0] $end
+$var reg 8 + frame_number [7:0] $end
+$var reg 1 $ page_fault $end
+$var reg 16 , physical_addr [15:0] $end
+$var reg 1 " protection_fault $end
+$var reg 1 - read_perm $end
+$var reg 1 ! translation_valid $end
+$var reg 1 . valid_bit $end
+$var reg 1 / write_perm $end
+$var integer 32 0 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b100000000 0
+1/
+1.
+1-
+b1010010100110100 ,
+b10100101 +
+b110100 *
+b10010 )
+b1001000110100 (
+b1001000110100 '
+1&
+0%
+0$
+b1010010100110100 #
+0"
+1!
+$end
+#10000
+1$
+b0 +
+0/
+0-
+0.
+0!
+b0 #
+b0 ,
+b110000 )
+b10000 *
+b11000000010000 '
+b11000000010000 (
+#20000
+1"
+b10110010 +
+1-
+1.
+0$
+b100000 )
+b10101010 *
+1%
+b10000010101010 '
+b10000010101010 (
+#50000

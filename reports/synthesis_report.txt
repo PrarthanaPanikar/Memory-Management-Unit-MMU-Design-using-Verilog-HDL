@@ -1,0 +1,591 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66+103 (git sha1 e2903c4a5, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 13.2.1)
+
+-- Executing script file `simulation\synth.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/mmu.v
+Parsing Verilog input from `rtl/mmu.v' to AST representation.
+Generating RTLIL representation for module `\mmu'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \mmu
+
+2.2. Analyzing design hierarchy..
+Top module:  \mmu
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $proc$rtl/mmu.v:61$265 in module mmu.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 272 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~5 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\mmu.$proc$rtl/mmu.v:43$539'.
+Creating decoders for process `\mmu.$proc$rtl/mmu.v:61$265'.
+     1/25: $5\translation_valid[0:0]
+     2/25: $5\physical_addr[15:0]
+     3/25: $5\protection_fault[0:0]
+     4/25: $4\translation_valid[0:0]
+     5/25: $4\physical_addr[15:0]
+     6/25: $4\protection_fault[0:0]
+     7/25: $3\translation_valid[0:0]
+     8/25: $3\protection_fault[0:0]
+     9/25: $3\physical_addr[15:0]
+    10/25: $2\page_fault[0:0]
+    11/25: $2\translation_valid[0:0]
+    12/25: $2\protection_fault[0:0]
+    13/25: $2\physical_addr[15:0]
+    14/25: $1\translation_valid[0:0]
+    15/25: $1\protection_fault[0:0]
+    16/25: $1\page_fault[0:0]
+    17/25: $1\physical_addr[15:0]
+    18/25: $1\frame_number[7:0]
+    19/25: $1$mem2bits$\page_table$rtl/mmu.v:73$264[10:0]$273
+    20/25: $1\write_perm[0:0]
+    21/25: $1$mem2bits$\page_table$rtl/mmu.v:72$263[10:0]$272
+    22/25: $1\read_perm[0:0]
+    23/25: $1$mem2bits$\page_table$rtl/mmu.v:71$262[10:0]$271
+    24/25: $1\valid_bit[0:0]
+    25/25: $1$mem2bits$\page_table$rtl/mmu.v:70$261[10:0]$270
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\mmu.\i' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$2_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$3_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$4_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$5_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$6_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$7_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$8_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$9_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$10_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$11_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$12_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$13_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$14_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$15_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$16_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$17_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$18_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$19_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$20_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$21_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$22_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$23_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$24_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$25_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$26_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$27_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$28_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$29_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$30_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$31_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$32_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$33_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$34_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$35_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$36_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$37_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$38_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$39_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$40_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$41_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$42_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$43_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$44_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$45_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$46_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$47_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$48_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$49_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$50_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$51_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$52_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$53_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$54_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$55_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$56_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$57_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$58_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$59_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$60_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$61_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$62_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$63_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$64_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$65_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$66_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$67_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$68_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$69_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$70_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$71_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$72_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$73_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$74_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$75_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$76_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$77_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$78_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$79_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$80_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$81_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$82_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$83_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$84_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$85_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$86_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$87_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$88_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$89_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$90_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$91_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$92_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$93_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$94_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$95_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$96_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$97_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$98_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$99_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$100_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$101_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$102_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$103_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$104_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$105_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$106_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$107_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$108_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$109_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$110_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$111_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$112_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$113_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$114_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$115_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$116_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$117_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$118_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$119_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$120_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$121_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$122_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$123_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$124_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$125_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$126_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$127_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$128_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$129_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$130_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$131_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$132_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$133_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$134_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$135_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$136_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$137_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$138_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$139_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$140_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$141_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$142_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$143_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$144_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$145_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$146_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$147_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$148_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$149_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$150_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$151_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$152_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$153_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$154_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$155_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$156_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$157_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$158_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$159_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$160_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$161_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$162_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$163_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$164_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$165_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$166_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$167_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$168_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$169_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$170_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$171_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$172_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$173_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$174_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$175_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$176_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$177_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$178_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$179_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$180_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$181_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$182_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$183_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$184_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$185_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$186_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$187_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$188_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$189_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$190_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$191_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$192_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$193_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$194_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$195_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$196_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$197_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$198_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$199_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$200_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$201_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$202_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$203_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$204_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$205_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$206_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$207_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$208_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$209_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$210_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$211_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$212_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$213_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$214_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$215_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$216_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$217_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$218_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$219_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$220_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$221_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$222_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$223_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$224_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$225_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$226_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$227_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$228_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$229_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$230_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$231_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$232_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$233_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$234_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$235_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$236_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$237_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$238_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$239_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$240_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$241_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$242_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$243_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$244_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$245_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$246_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$247_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$248_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$249_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$250_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$251_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$252_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$253_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$254_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$255_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$256_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:46$257_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:50$258_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:52$259_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.$memwr$\page_table$rtl/mmu.v:54$260_EN' from process `\mmu.$proc$rtl/mmu.v:43$539'.
+No latch inferred for signal `\mmu.\physical_addr' from process `\mmu.$proc$rtl/mmu.v:61$265'.
+No latch inferred for signal `\mmu.\page_fault' from process `\mmu.$proc$rtl/mmu.v:61$265'.
+No latch inferred for signal `\mmu.\protection_fault' from process `\mmu.$proc$rtl/mmu.v:61$265'.
+No latch inferred for signal `\mmu.\translation_valid' from process `\mmu.$proc$rtl/mmu.v:61$265'.
+Latch inferred for signal `\mmu.\valid_bit' from process `\mmu.$proc$rtl/mmu.v:61$265': $auto$proc_dlatch.cc:439:proc_dlatch$968
+Latch inferred for signal `\mmu.\read_perm' from process `\mmu.$proc$rtl/mmu.v:61$265': $auto$proc_dlatch.cc:439:proc_dlatch$971
+Latch inferred for signal `\mmu.\write_perm' from process `\mmu.$proc$rtl/mmu.v:61$265': $auto$proc_dlatch.cc:439:proc_dlatch$974
+Latch inferred for signal `\mmu.\frame_number' from process `\mmu.$proc$rtl/mmu.v:61$265': $auto$proc_dlatch.cc:439:proc_dlatch$977
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `mmu.$proc$rtl/mmu.v:43$539'.
+Found and cleaned up 5 empty switches in `\mmu.$proc$rtl/mmu.v:61$265'.
+Removing empty process `mmu.$proc$rtl/mmu.v:61$265'.
+Cleaned up 5 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+<suppressed ~43 debug messages>
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 319 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Computing hashes of 316 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \mmu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$950.
+    dead port 2/2 on $mux $procmux$950.
+    dead port 1/2 on $mux $procmux$944.
+    dead port 2/2 on $mux $procmux$944.
+    dead port 1/2 on $mux $procmux$938.
+    dead port 2/2 on $mux $procmux$938.
+    dead port 2/2 on $mux $procmux$920.
+    dead port 2/2 on $mux $procmux$914.
+    dead port 2/2 on $mux $procmux$908.
+    dead port 2/2 on $mux $procmux$902.
+    dead port 2/2 on $mux $procmux$896.
+    dead port 2/2 on $mux $procmux$894.
+    dead port 2/2 on $mux $procmux$887.
+    dead port 2/2 on $mux $procmux$885.
+    dead port 2/2 on $mux $procmux$878.
+    dead port 2/2 on $mux $procmux$876.
+    dead port 2/2 on $mux $procmux$869.
+    dead port 2/2 on $mux $procmux$867.
+    dead port 1/2 on $mux $procmux$864.
+    dead port 2/2 on $mux $procmux$857.
+    dead port 2/2 on $mux $procmux$855.
+    dead port 1/2 on $mux $procmux$852.
+    dead port 2/2 on $mux $procmux$845.
+    dead port 2/2 on $mux $procmux$843.
+    dead port 1/2 on $mux $procmux$840.
+    dead port 2/2 on $mux $procmux$833.
+    dead port 2/2 on $mux $procmux$831.
+    dead port 2/2 on $mux $procmux$828.
+    dead port 2/2 on $mux $procmux$821.
+    dead port 2/2 on $mux $procmux$819.
+    dead port 2/2 on $mux $procmux$816.
+    dead port 2/2 on $mux $procmux$809.
+    dead port 2/2 on $mux $procmux$807.
+    dead port 2/2 on $mux $procmux$804.
+    dead port 1/2 on $mux $procmux$956.
+    dead port 2/2 on $mux $procmux$956.
+Removed 36 multiplexer ports.
+<suppressed ~49 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \mmu.
+Performed a total of 0 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 284 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+Removed 7 unused cells and 667 unused wires.
+<suppressed ~12 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \mmu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~21 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \mmu.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 277 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+
+4.16. Finished fast OPT passes. (There is nothing left to do.)
+
+5. Executing MEMORY pass.
+
+5.1. Executing OPT_MEM pass (optimize memories).
+mmu.page_table: removing const-0 lane 3
+mmu.page_table: removing const-0 lane 6
+Performed a total of 1 transformations.
+
+5.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\page_table'[0] in module `\mmu': no output FF found.
+Checking read port address `\page_table'[0] in module `\mmu': no address FF found.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+
+5.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+
+5.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \page_table in module \mmu:
+  created 256 $dff cells and 0 static cells of width 9.
+  read interface: 0 $dff and 255 $mux cells.
+  write interface: 0 write mux blocks.
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+<suppressed ~242 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 30 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \mmu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \mmu.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 30 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+Removed 0 unused cells and 498 unused wires.
+<suppressed ~1 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \mmu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \mmu.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\mmu'.
+Computing hashes of 30 cells of `\mmu'.
+Finding duplicate cells in `\mmu'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \mmu..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module mmu.
+
+6.16. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Printing statistics.
+
+=== mmu ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+      277 wire bits
+       10 public wires
+       85 public wire bits
+        7 ports
+       37 port bits
+       30 cells
+       30   $mux
+
+End of script. Logfile hash: f06bc8b8d4
+Yosys 0.66+103 (git sha1 e2903c4a5, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 13.2.1)
+Time spent: 3% 7x opt_expr (0 sec), 3% 6x opt_merge (0 sec), ...
